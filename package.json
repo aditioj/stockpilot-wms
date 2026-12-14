@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
-    "preview": "vite preview --host"
+    "preview": "vite preview --host",
+    "deploy:cf": "vite build --base=/ --outDir dist-cf && npx wrangler pages deploy dist-cf --project-name stockpilot-wms --branch main"
   },
   "dependencies": {
     "jsbarcode": "^3.12.3",

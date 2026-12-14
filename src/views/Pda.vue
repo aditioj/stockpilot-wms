@@ -214,7 +214,7 @@ watch(screen, focus)
 <template>
   <div class="stage" :class="{ embed }">
     <div class="aside">
-      <div class="row"><button class="btn sm" @click="router.push('/')">← Ke WMS web</button><button class="btn sm" @click="router.push('/start')">Pilih tampilan</button></div>
+      <div class="row"><button class="btn sm" @click="router.push('/')">← Ke WMS web</button><button class="btn sm" @click="router.push('/coba')">Pilih tampilan</button></div>
       <h1>PDA Scanner</h1>
       <p class="muted">Untuk PDA Android atau HP gudang, dibuka dari browser tanpa install APK. Scanner fisik mengetik hasil scan ke kolom scan.</p>
       

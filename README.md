@@ -13,7 +13,11 @@ npm run dev        # http://localhost:5180
 
 Build statis (bisa dibuka dari server mana pun): `npm run build` lalu upload folder `dist/`.
 
-Halaman awal (`/#/start`) menampilkan dua mockup: laptop (WMS web) dan PDA. Pengunjung pilih mau coba yang mana.
+Halaman awal (`/#/start`) adalah landing: fitur, papan pergerakan stok (data demo asli), alur satu lot, dan cakupan MVP.
+Tombol "Coba demo" membuka `/#/coba`: dua mockup, laptop (WMS web) dan PDA, untuk dipilih pengunjung.
+
+Deploy ke Cloudflare Pages: `npx wrangler login` (sekali), lalu `npm run deploy:cf`.
+Foto arsip di `public/img/` (CC0, Library of Congress / rawpixel); kreditnya ada di footer landing.
 
 Link cepat (auto-login):
 - `/#/?as=2` Kepala Gudang

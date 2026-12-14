@@ -22,7 +22,7 @@ function go(id) {
       </div>
       <div class="field"><label>Password</label><input type="password" value="demo-only" disabled /></div>
       <button class="btn primary full" @click="go()">Masuk</button>
-      <button class="btn back" @click="router.push('/start')">← Pilih tampilan lain</button>
+      <button class="btn back" @click="router.push('/coba')">← Pilih tampilan lain</button>
       <div class="sep">atau buka langsung</div>
       <div class="quick">
         <button class="btn" @click="go(2)">Dashboard Kepala Gudang</button>
