@@ -1,0 +1,102 @@
+:root {
+  /* framed-sheet: tinted frame, white sheet, colour only on data */
+  --bg: #f6f8f7;          /* frame: sidebar + top bar, green-grey from the warehouse floor paint */
+  --surface: #ffffff;
+  --surface-2: #f4f6f8;
+  --active: #e8ecea;
+  --border: #e8eaec;
+  --rule: #f0f1f2;
+  --control: #cdced1;
+  --text: #131416;
+  --muted: #5d5f60;
+  --brand: #1b6c80;
+  --brand-2: #155667;
+  --brand-soft: #e3eff2;
+  --ink-btn: #131416;
+  --green: #1e7b4f; --green-soft: #dcfae5; --green-ink: #04250e;
+  --red: #c4242a; --red-soft: #ffedea; --red-ink: #831c1e;
+  --amber: #92400e; --amber-soft: #fff4dc; --amber-ink: #92400e;
+  --blue: #2f70bb; --blue-soft: #e6effa; --blue-ink: #1e4f8a;
+  --violet: #a86f0c; --violet-soft: #fbf0db; --violet-ink: #6e4706;
+  --gray: #353736; --gray-soft: #ebedee;
+  --chart-1: #1b6c80; --chart-2: #b9c0c5;
+  --radius: 8px;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { font-family: 'IBM Plex Sans', Inter, system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 14px; color: var(--text); background: var(--bg); -webkit-font-smoothing: antialiased; }
+a { color: var(--brand); text-decoration: none; }
+h1 { font-size: 22px; margin: 0; font-weight: 600; letter-spacing: -.01em; }
+h2 { font-size: 15px; margin: 0; font-weight: 600; }
+h3 { font-size: 14px; margin: 0 0 8px; font-weight: 600; }
+.mono { font-family: var(--mono); font-size: 13px; }
+.muted { color: var(--muted); }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.pos { color: var(--green); } .neg { color: var(--red); }
+
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; flex-wrap: wrap; }
+.page-head p { margin: 4px 0 0; color: var(--muted); }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.card-h { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid var(--border); gap: 8px; }
+.card-b { padding: 16px; }
+.grid { display: grid; gap: 16px; }
+.g2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .g4 { grid-template-columns: repeat(2, 1fr); } .g3, .g2 { grid-template-columns: 1fr; } }
+
+.kpi { padding: 16px; }
+.kpi .l { color: var(--muted); font-size: 12.5px; }
+.kpi .v { font-size: 28px; font-weight: 400; margin-top: 6px; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.kpi .s { font-size: 12px; margin-top: 4px; color: var(--muted); }
+
+table.t { width: 100%; border-collapse: collapse; }
+.t th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12.5px; padding: 10px 12px; border-bottom: 1px solid var(--border); background: var(--surface); white-space: nowrap; position: sticky; top: 0; z-index: 1; }
+.t td { padding: 11px 12px; border-bottom: 1px solid var(--rule); vertical-align: middle; }
+.t tr:last-child td { border-bottom: 0; }
+.t tbody tr.click { cursor: pointer; }
+.t tbody tr.click:hover { background: var(--surface-2); }
+.t th.num, .t td.num { text-align: right; }
+.scroll { max-height: calc(100vh - 220px); overflow: auto; }
+
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; white-space: nowrap; }
+.b-green { background: var(--green-soft); color: var(--green-ink); }
+.b-red { background: var(--red-soft); color: var(--red-ink); }
+.b-amber { background: var(--amber-soft); color: var(--amber-ink); }
+.b-blue { background: var(--blue-soft); color: var(--blue-ink); }
+.b-violet { background: var(--violet-soft); color: var(--violet-ink); }
+.b-gray { background: var(--gray-soft); color: var(--gray); }
+
+.btn { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border-radius: 6px; border: 1px solid var(--control); background: var(--surface); color: var(--text); font: inherit; font-weight: 550; cursor: pointer; white-space: nowrap; }
+.btn:hover { background: var(--surface-2); }
+.btn.primary { background: var(--ink-btn); border-color: var(--ink-btn); color: #fff; }
+.btn.primary:hover { background: #2a2c2f; }
+.btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; }
+.btn.danger { color: var(--red); }
+.btn.sm { height: 28px; padding: 0 10px; font-size: 12.5px; }
+.btn:disabled { opacity: .45; cursor: not-allowed; }
+
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 12.5px; color: var(--muted); font-weight: 500; }
+input, select, textarea { font: inherit; height: 32px; padding: 0 10px; border: 1px solid var(--control); border-radius: 6px; background: var(--surface); color: var(--text); min-width: 0; }
+textarea { height: auto; padding: 8px 10px; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--brand-soft); border-color: var(--brand); }
+.toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.toolbar input[type=search] { width: 240px; }
+
+.tabs { display: flex; gap: 2px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+.tabs button { background: none; border: 0; padding: 10px 14px; font: inherit; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; font-weight: 550; }
+.tabs button.on { color: var(--text); border-color: var(--text); font-weight: 600; }
+
+.bar { height: 6px; border-radius: 99px; background: var(--gray-soft); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--brand); border-radius: 99px; }
+.empty { padding: 32px; text-align: center; color: var(--muted); }
+.row { display: flex; gap: 8px; align-items: center; }
+.spacer { flex: 1; }
+.lock { padding: 60px 20px; text-align: center; color: var(--muted); }
+
+/* pratinjau di halaman awal: tanpa scrollbar */
+html.embed, html.embed * { scrollbar-width: none; }
+html.embed ::-webkit-scrollbar { display: none; }
