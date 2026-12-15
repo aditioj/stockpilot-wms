@@ -6,6 +6,7 @@ import Wordmark from '../components/Wordmark.vue'
 import PdaFrame from '../components/PdaFrame.vue'
 import Icon from '../components/Icon.vue'
 import Check from '../components/Check.vue'
+import BackHome from '../components/BackHome.vue'
 import { NAV } from '../nav.js'
 
 const base = import.meta.env.BASE_URL
@@ -125,7 +126,7 @@ const steps = [
       <div class="wrap heroin">
         <div class="copy">
           <h1><span>Warehouse</span> <span>Management System</span></h1>
-          <p class="lead">Untuk gudang pabrik: kelola stok per lot secara real-time, dari barang datang, disimpan di rak, sampai keluar ke produksi. WMS web untuk kantor, PDA scanner untuk lantai gudang.</p>
+          <p class="lead">Solusi Warehouse Management: kelola stok per lot secara real-time, dari barang datang, disimpan di rak, sampai keluar ke produksi. WMS web untuk kantor, PDA scanner untuk lantai gudang.</p>
           <ul class="ticks">
             <li><Check /> Barang keluar otomatis FIFO per lot</li>
             <li><Check /> Label barcode dan QR untuk item dan rak</li>
@@ -267,6 +268,7 @@ const steps = [
       </div>
       <div class="wrap copy2">© 2026 StockPilot-WMS · prototipe demo</div>
     </footer>
+    <BackHome />
   </div>
 </template>
 
@@ -317,7 +319,7 @@ ul, ol { padding: 0; list-style: none; }
 .scr { background: #1c1e20; border-radius: 12px 12px 0 0; padding: 10px; }
 .scr img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .lapbase { height: 14px; margin: 0 -5%; background: #c9cdd0; border-radius: 0 0 12px 12px; }
-.pda { position: absolute; right: 0; bottom: 0; width: 160px; }
+.pda { position: absolute; right: 0; bottom: 0; width: 220px; scale: .73; transform-origin: right bottom; transform-box: border-box; }
 .pda img { display: block; width: 100%; height: auto; }
 
 /* facts */
@@ -462,7 +464,7 @@ ul, ol { padding: 0; list-style: none; }
   .hero h1 { font-size: 9.4vw; }
   .ctas .b { flex: 1 1 100%; }
   .lap { margin-right: 48px; }
-  .pda { width: 110px; }
+  .pda { scale: .5; }
   .factsin { grid-template-columns: 1fr 1fr; }
   .factsin > div { padding: 20px 8px; }
 

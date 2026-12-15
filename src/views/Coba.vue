@@ -5,6 +5,7 @@ import { useRouter } from 'vue-router'
 import { state } from '../store'
 import Wordmark from '../components/Wordmark.vue'
 import PdaFrame from '../components/PdaFrame.vue'
+import BackHome from '../components/BackHome.vue'
 
 const router = useRouter()
 const lap = ref(null), pda = ref(null)
@@ -65,6 +66,7 @@ function goPda() { state.currentUserId = 3; router.push('/pda') }
         </section>
       </div>
     </main>
+    <BackHome />
   </div>
 </template>
 
